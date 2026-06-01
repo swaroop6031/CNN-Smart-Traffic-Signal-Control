@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+
+# PyCharm
+.idea/
+
+# Dataset
+Traffic Dataset/
+
+# Trained Models
+runs/
+weights/
+*.pt
+
+# TensorBoard
+events.out.*
